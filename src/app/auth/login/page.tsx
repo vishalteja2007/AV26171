@@ -28,7 +28,7 @@ export default function LoginPage() {
     if (user) {
       if (role === 'student') router.push('/student');
       else if (role === 'teacher') router.push('/teacher');
-      else router.push('/');
+      else if (role === 'admin') router.push('/admin');
     } else {
       setError('Invalid email or password. Please try again.');
     }
